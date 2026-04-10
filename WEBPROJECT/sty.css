@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  text-align: center;
+  background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+  color: #ffffff;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+h1 {
+  margin-top: 20px;
+  font-size: 36px;
+  letter-spacing: 2px;
+  color: #00e6e6;
+}
+
+p {
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+canvas {
+  background: radial-gradient(circle, #000000, #111111);
+  display: block;
+  margin: 20px auto;
+  border: 3px solid #00e6e6;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #00e6e6;
+}
